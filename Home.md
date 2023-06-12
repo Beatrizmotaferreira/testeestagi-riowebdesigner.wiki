@@ -1,0 +1,2 @@
+Welcome to the testeestagi-riowebdesigner wiki!
+Olá, me chamo Beatriz Mota Ferreira, tenho 22 anos e sou estudante de Design Industrial na UFRJ. Tenho previsão de formatura em dezembro de 2024. Já trabalhei como social media e como webdesigner criando projetos gráficos para redes sociais [Social media ](https://www.behance.net/gallery/164524377/Design-Saber-Particular) e também projetei a interface de um site. [Website ](https://www.behance.net/gallery/170889369/Design-Ecofoto-UFRJ)
